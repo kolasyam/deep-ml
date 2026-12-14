@@ -1,10 +1,27 @@
 import numpy as np
 
 def reshape_matrix(a: list[list[int | float]], new_shape: tuple[int, int]) -> list[list[int | float]]:
-    arr = np.array(a)
+    rows, cols = new_shape
 
-    if arr.size != new_shape[0] * new_shape[1]:
+    # Calculate total elements
+    total = 0
+    for row in a:
+        total += len(row)
+
+    # Check whether reshaping is possible
+    if total != rows * cols:
         return []
 
-    reshaped = arr.reshape(new_shape)
-    return reshaped.tolist()
+    result = []
+    current_row = []
+    
+    # Traverse original matrix
+    for row in a:
+        for element in row:
+            current_row.append(element)
+
+            if len(current_row) == cols:
+                result.append(current_row)
+                current_row = []
+
+    return result
