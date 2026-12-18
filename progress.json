@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:41:16.598Z",
+  "generated_at": "2026-12-18T08:07:09.912Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -273,6 +273,19 @@
       "last_pushed_at": "2026-12-18T06:41:15.026Z",
       "language": "python",
       "lines": 56
+    },
+    "problem:1337": {
+      "kind": "problem",
+      "id": "1337",
+      "title": "Cohen's Kappa and Judge Position Bias",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/1337",
+      "path": "problems/1337-cohen-s-kappa-and-judge-position-bias",
+      "first_solved_at": "2026-12-18T08:07:08.477Z",
+      "last_pushed_at": "2026-12-18T08:07:08.477Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
