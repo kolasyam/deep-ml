@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 22 problems · 0 labs · 0 math · 0 intuition
+**23** solved · 23 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Orthogonal Projection of a Vector onto a Line](https://www.deep-ml.com/problems/66) | easy | 2026-02-18 | [solution](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line) |
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-01-22 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-01-25 | [solution](problems/0001-matrix-vector-dot-product) |
+| [R1-Zero's Template and Format Reward](https://www.deep-ml.com/problems/2006) | easy | 2026-12-20 | [solution](problems/2006-r1-zero-s-template-and-format-reward) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-01-25 | [solution](problems/0003-reshape-matrix) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-01-25 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Sycophancy Rate from Paired Belief Prompts](https://www.deep-ml.com/problems/1334) | easy | 2026-12-18 | [solution](problems/1334-sycophancy-rate-from-paired-belief-prompts) |
