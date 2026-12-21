@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:38:20.088Z",
+  "generated_at": "2026-12-21T09:47:47.581Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -299,6 +299,19 @@
       "last_pushed_at": "2026-12-20T17:38:18.285Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:2012": {
+      "kind": "problem",
+      "id": "2012",
+      "title": "Reflective Words and the Aha Moment",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2012",
+      "path": "problems/2012-reflective-words-and-the-aha-moment",
+      "first_solved_at": "2026-12-21T09:47:46.124Z",
+      "last_pushed_at": "2026-12-21T09:47:46.124Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
