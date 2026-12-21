@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:47:47.581Z",
+  "generated_at": "2026-12-21T18:41:24.515Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -312,6 +312,19 @@
       "last_pushed_at": "2026-12-21T09:47:46.124Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:2021": {
+      "kind": "problem",
+      "id": "2021",
+      "title": "RoPE at Base 500,000: Wavelengths for a Long Context",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2021",
+      "path": "problems/2021-rope-at-base-500-000-wavelengths-for-a-long-context",
+      "first_solved_at": "2026-12-21T18:41:22.981Z",
+      "last_pushed_at": "2026-12-21T18:41:22.981Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }

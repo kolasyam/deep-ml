@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 24 problems · 0 labs · 0 math · 0 intuition
+**25** solved · 25 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [R1-Zero's Template and Format Reward](https://www.deep-ml.com/problems/2006) | easy | 2026-12-20 | [solution](problems/2006-r1-zero-s-template-and-format-reward) |
 | [Reflective Words and the Aha Moment](https://www.deep-ml.com/problems/2012) | easy | 2026-12-21 | [solution](problems/2012-reflective-words-and-the-aha-moment) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-01-25 | [solution](problems/0003-reshape-matrix) |
+| [RoPE at Base 500,000: Wavelengths for a Long Context](https://www.deep-ml.com/problems/2021) | easy | 2026-12-21 | [solution](problems/2021-rope-at-base-500-000-wavelengths-for-a-long-context) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-01-25 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Sycophancy Rate from Paired Belief Prompts](https://www.deep-ml.com/problems/1334) | easy | 2026-12-18 | [solution](problems/1334-sycophancy-rate-from-paired-belief-prompts) |
 | [Transformation Matrix from Basis B to C](https://www.deep-ml.com/problems/27) | easy | 2026-02-06 | [solution](problems/0027-transformation-matrix-from-basis-b-to-c) |
