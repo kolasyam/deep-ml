@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 26 problems · 0 labs · 0 math · 0 intuition
+**27** solved · 27 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sycophancy Rate from Paired Belief Prompts](https://www.deep-ml.com/problems/1334) | easy | 2026-12-18 | [solution](problems/1334-sycophancy-rate-from-paired-belief-prompts) |
 | [Transformation Matrix from Basis B to C](https://www.deep-ml.com/problems/27) | easy | 2026-02-06 | [solution](problems/0027-transformation-matrix-from-basis-b-to-c) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-01-25 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Where the KV Cache Memory Goes: Reserved Slots, Internal Fragmentation and Paged Blocks](https://www.deep-ml.com/problems/2035) | easy | 2026-12-22 | [solution](problems/2035-where-the-kv-cache-memory-goes-reserved-slots-internal-fragmentation-and-paged-blocks) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-02-06 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Find Captain Redbeard's Hidden Treasure](https://www.deep-ml.com/problems/127) | medium | 2026-04-24 | [solution](problems/0127-find-captain-redbeard-s-hidden-treasure) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-02-06 | [solution](problems/0009-matrix-times-matrix) |

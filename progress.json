@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:45:11.646Z",
+  "generated_at": "2026-12-22T18:26:40.426Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -338,6 +338,19 @@
       "last_pushed_at": "2026-12-22T07:45:09.931Z",
       "language": "python",
       "lines": 48
+    },
+    "problem:2035": {
+      "kind": "problem",
+      "id": "2035",
+      "title": "Where the KV Cache Memory Goes: Reserved Slots, Internal Fragmentation and Paged Blocks",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2035",
+      "path": "problems/2035-where-the-kv-cache-memory-goes-reserved-slots-internal-fragmentation-and-paged-blocks",
+      "first_solved_at": "2026-12-22T18:26:38.365Z",
+      "last_pushed_at": "2026-12-22T18:26:38.365Z",
+      "language": "python",
+      "lines": 65
     }
   }
 }
