@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:26:40.426Z",
+  "generated_at": "2026-12-23T07:50:50.084Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -351,6 +351,19 @@
       "last_pushed_at": "2026-12-22T18:26:38.365Z",
       "language": "python",
       "lines": 65
+    },
+    "problem:2038": {
+      "kind": "problem",
+      "id": "2038",
+      "title": "Normalized Latency and the Highest Request Rate a Server Sustains",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2038",
+      "path": "problems/2038-normalized-latency-and-the-highest-request-rate-a-server-sustains",
+      "first_solved_at": "2026-12-23T07:50:48.279Z",
+      "last_pushed_at": "2026-12-23T07:50:48.279Z",
+      "language": "python",
+      "lines": 50
     }
   }
 }

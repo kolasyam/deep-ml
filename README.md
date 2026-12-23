@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**27** solved · 27 problems · 0 labs · 0 math · 0 intuition
+**28** solved · 28 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Line-Level De-duplication Across Document Buckets](https://www.deep-ml.com/problems/2022) | easy | 2026-12-22 | [solution](problems/2022-line-level-de-duplication-across-document-buckets) |
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-01-22 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-01-25 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Normalized Latency and the Highest Request Rate a Server Sustains](https://www.deep-ml.com/problems/2038) | easy | 2026-12-23 | [solution](problems/2038-normalized-latency-and-the-highest-request-rate-a-server-sustains) |
 | [R1-Zero's Template and Format Reward](https://www.deep-ml.com/problems/2006) | easy | 2026-12-20 | [solution](problems/2006-r1-zero-s-template-and-format-reward) |
 | [Reflective Words and the Aha Moment](https://www.deep-ml.com/problems/2012) | easy | 2026-12-21 | [solution](problems/2012-reflective-words-and-the-aha-moment) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-01-25 | [solution](problems/0003-reshape-matrix) |
