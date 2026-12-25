@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:15:03.626Z",
+  "generated_at": "2026-12-25T09:30:28.621Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -377,6 +377,19 @@
       "last_pushed_at": "2026-12-25T07:15:02.796Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:2168": {
+      "kind": "problem",
+      "id": "2168",
+      "title": "Trim Chat History to a Token Budget",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2168",
+      "path": "problems/2168-trim-chat-history-to-a-token-budget",
+      "first_solved_at": "2026-12-25T09:30:27.125Z",
+      "last_pushed_at": "2026-12-25T09:30:27.125Z",
+      "language": "python",
+      "lines": 48
     }
   }
 }
