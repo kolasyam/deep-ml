@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:50:50.084Z",
+  "generated_at": "2026-12-25T07:15:03.626Z",
   "items": {
     "problem:119": {
       "kind": "problem",
@@ -364,6 +364,19 @@
       "last_pushed_at": "2026-12-23T07:50:48.279Z",
       "language": "python",
       "lines": 50
+    },
+    "problem:2039": {
+      "kind": "problem",
+      "id": "2039",
+      "title": "How Long Would Training Take? Compute from Parameters and Tokens",
+      "difficulty": "easy",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2039",
+      "path": "problems/2039-how-long-would-training-take-compute-from-parameters-and-tokens",
+      "first_solved_at": "2026-12-25T07:15:02.796Z",
+      "last_pushed_at": "2026-12-25T07:15:02.796Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
